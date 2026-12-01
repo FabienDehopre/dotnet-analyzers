@@ -1,0 +1,4 @@
+<Project>
+  <!-- Here, not in Directory.Packages.props: that file is read before the project body, so it cannot see IsAnalyzerCompatibilityProject. PackageVersion items still apply from a .targets file, since restore reads the fully evaluated project. -->
+  <Import Project="$(MSBuildThisFileDirectory)Directory.Packages.Analyzers.props" Condition="'$(IsAnalyzerCompatibilityProject)' == 'true'" />
+</Project>

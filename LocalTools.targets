@@ -1,0 +1,13 @@
+<Project>
+  <!-- Imported by Directory.Solution.targets and by the projects that need local tools, so a solution build and a single-project build both restore them. -->
+
+  <!-- No Inputs/Outputs: the tools live in the NuGet cache, outside the repo, so only `dotnet tool restore` knows whether they are there. A no-op restore takes a fraction of a second. -->
+  <Target Name="RestoreLocalTools">
+    <Exec Command="dotnet tool restore" StandardOutputImportance="Low" StandardErrorImportance="High" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+  </Target>
+
+  <!-- HUSKY=0 turns it off, as CI does. -->
+  <Target Name="InstallGitHooks" AfterTargets="Restore" DependsOnTargets="RestoreLocalTools" Condition="'$(HUSKY)' != '0'">
+    <Exec Command="dotnet husky install" StandardOutputImportance="Low" StandardErrorImportance="High" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+  </Target>
+</Project>

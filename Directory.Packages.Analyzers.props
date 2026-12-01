@@ -1,0 +1,21 @@
+<Project>
+  <!--
+    The analyzer's compatibility baseline: imported by Directory.Build.targets for the projects that set IsAnalyzerCompatibilityProject, the ones that ship in the compiler.
+    The analyzer loads in the compiler of every SDK from the floor up, SDK 10.0.100 with Roslyn 5.0.0 (ADR-0004), and that compiler brings its own copy of these libraries: a newer one builds, then fails to load there.
+    These are the versions Microsoft.CodeAnalysis.CSharp 5.0.0 restores. They are pinned here, apart from Directory.Packages.props, because CentralPackageTransitivePinningEnabled would let a PackageVersion added there, for the tests or for a vulnerability fix, raise them in the analyzer too.
+    They look stale on purpose: never bump one alone. When the floor moves, set RoslynMinVersion in Directory.Packages.props, restore, and copy the versions of src/BelgianRail.Analyzers/obj/project.assets.json here.
+    The Roslyn of each SDK: https://learn.microsoft.com/en-us/visualstudio/extensibility/roslyn-version-support
+  -->
+  <ItemGroup>
+    <PackageVersion Update="Microsoft.CodeAnalysis.CSharp" Version="$(RoslynMinVersion)" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Common" Version="$(RoslynMinVersion)" />
+    <PackageVersion Include="System.Buffers" Version="4.6.0" />
+    <PackageVersion Include="System.Collections.Immutable" Version="9.0.0" />
+    <PackageVersion Include="System.Memory" Version="4.6.0" />
+    <PackageVersion Include="System.Numerics.Vectors" Version="4.6.0" />
+    <PackageVersion Include="System.Reflection.Metadata" Version="9.0.0" />
+    <PackageVersion Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.0" />
+    <PackageVersion Include="System.Text.Encoding.CodePages" Version="8.0.0" />
+    <PackageVersion Include="System.Threading.Tasks.Extensions" Version="4.6.0" />
+  </ItemGroup>
+</Project>

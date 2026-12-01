@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "skills": {
+    "dotnet-inspect": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/dotnet-inspect/SKILL.md",
+      "computedHash": "3788adc2d1b00922b2a554ff3b689799b24eed54aa26de464845f491d1fe2006"
+    },
+    "dotnet-inspect-compatibility": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/compatibility/SKILL.md",
+      "computedHash": "0a56485a2af77040efc365e8dd326c3ebbb4133504a4b7e9fd5520a4c89e4b26"
+    },
+    "dotnet-inspect-correctness": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/correctness/SKILL.md",
+      "computedHash": "aef683ef70010c91a56e062dd4fb35fa7db0cd1f334d014afa27bbedf3c551c3"
+    },
+    "dotnet-inspect-package-skills": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/package-skills/SKILL.md",
+      "computedHash": "be6a31358e23620c1247cb25ec94b269f61b1d15b30394b36a2ea5d19674a660"
+    },
+    "dotnet-inspect-project-analysis": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/project-analysis/SKILL.md",
+      "computedHash": "14731ae2de266ddb891258ef37f9366b5df72c93227367715a5b17f03390e82e"
+    },
+    "dotnet-inspect-query": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/query/SKILL.md",
+      "computedHash": "aa3fa46b2ab09c99a4b513eac724a5c18193365971536efb8e60f6399534608b"
+    },
+    "dotnet-inspect-relationships": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/relationships/SKILL.md",
+      "computedHash": "41adc12d5e84a11f4ef8f5b5ee82b3e05e812048bfc7baa38510742c3c5ee8b9"
+    },
+    "dotnet-inspect-signals": {
+      "source": "richlander/dotnet-inspect",
+      "commit": "44c2ec7a3873523f8a53e7195863e1ac40df65f3",
+      "sourceType": "github",
+      "skillPath": "skills/signals/SKILL.md",
+      "computedHash": "adf09c2621e5942a3247a87c654091a2927e7385737ba190f5dfc36d9fbc87ac"
+    },
+    "roslyn-analyzers": {
+      "source": "github/awesome-copilot",
+      "commit": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
+      "sourceType": "github",
+      "skillPath": "skills/roslyn-analyzers/SKILL.md",
+      "computedHash": "6e4fc9cc413ddf6de64b686cab4e8d3be37958ac7713a848fb3511491cb28ac5"
+    }
+  }
+}

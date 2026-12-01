@@ -1,0 +1,4 @@
+<Project>
+  <!-- A solution restore never runs the projects' own Restore target, so the hook has to live at the solution level too. -->
+  <Import Project="LocalTools.targets" />
+</Project>
