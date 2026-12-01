@@ -1,0 +1,15 @@
+{
+  "types": ["feat", "fix", "build", "chore", "ci", "docs", "style", "refactor", "perf", "test", "revert"],
+  "scopes": ["comments", "build", "ci"],
+  "scopeRequired": false,
+  "allowMultipleScopes": true,
+  "allowBreakingChanges": true,
+  "headerMaxLength": 100,
+  "subjectMinLength": 3,
+  "subjectCase": "lower-first",
+  "subjectNoTrailingPeriod": true,
+  "requireBlankLineAfterHeader": true,
+  "requiredPattern": null,
+  "requiredPatternMessage": "The message must reference a ticket (e.g., #123).",
+  "ignorePatterns": ["^Merge ", "^Revert \"", "^(fixup|squash|amend)! ", "^Initial commit$"]
+}

@@ -1,0 +1,36 @@
+{
+   "$schema": "https://alirezanet.github.io/Husky.Net/schema.json",
+   "tasks": [
+     {
+       "name": "dotnet-format",
+       "group": "pre-commit",
+       "command": "dotnet",
+       "args": ["format", "--include", "${staged}"],
+       "include": ["**/*.cs"]
+     },
+     {
+       "name": "build",
+       "group": "pre-push",
+       "command": "dotnet",
+       "args": ["build", "--no-restore", "--configuration", "Release"]
+     },
+     {
+       "name": "unit-tests",
+       "group": "pre-push",
+       "command": "dotnet",
+       "args": ["test", "--test-modules", "tests/**/bin/Release/**/*.Tests.dll"]
+     },
+     {
+       "name": "commit-message-linter",
+       "group": "commit-msg",
+       "command": "dotnet",
+       "args": [
+         "husky",
+         "exec",
+         ".husky/csx/commit-lint.csx",
+         "--args",
+         "${args}"
+       ]
+     }
+   ]
+}
